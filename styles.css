@@ -765,3 +765,14 @@ img.avatar { object-position: center 18%; }
 /* collaborator logos show in colour on hover */
 .collab-logos img { filter: grayscale(1); opacity: 0.8; }
 .collab-logos img:hover { filter: none; opacity: 1; }
+
+/* homepage metrics */
+.stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.stats strong { display: block; font-family: var(--display); font-size: 48px; font-weight: 700; line-height: 1; color: var(--forest); }
+.stats span { display: block; margin-top: 10px; font-size: 15px; line-height: 1.4; }
+@media (max-width: 760px) { .stats { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
+.stats .stat-logo { display: block; height: 32px; width: auto; margin-bottom: 14px; }
+.stats .stat-logo-row { display: flex; align-items: center; gap: 8px; height: 32px; margin: 0 0 14px; font-family: var(--display); font-weight: 600; font-size: 17px; }
+.stats .stat-logo-row .stat-logo { margin: 0; }
+/* stats without a logo: pad so numbers line up across the row */
+.stats li:not(:has(.stat-logo)) strong { margin-top: 46px; }
