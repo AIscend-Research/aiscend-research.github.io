@@ -322,28 +322,6 @@ html { scroll-padding-top: 90px; }
   max-width: 44ch;
 }
 
-/* ---------- run by ---------- */
-.runby {
-  margin-top: 34px;
-  padding-top: 22px;
-  border-top: 1px solid var(--line);
-}
-
-.runby-label {
-  display: block;
-  margin-bottom: 6px;
-  font-family: var(--display);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #8d8877;
-}
-
-.runby p { margin: 0 !important; font-size: 19px !important; font-weight: 600; }
-.runby a { border-bottom: 1px solid rgba(31, 92, 80, 0.3); }
-.runby a:hover { border-bottom-color: var(--forest); }
-
 /* ---------- verticals ---------- */
 .verticals {
   list-style: none;
@@ -776,3 +754,12 @@ img.avatar { object-position: center 18%; }
 .stats .stat-logo-row .stat-logo { margin: 0; }
 /* stats without a logo: pad so numbers line up across the row */
 .stats li:not(:has(.stat-logo)) strong { margin-top: 46px; }
+
+/* founding orgs (about) */
+.orgs { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.org { display: flex; flex-direction: column; gap: 16px; padding: 24px; border: 1px solid var(--line); border-radius: 12px; background: #fff; transition: border-color .2s, transform .2s; }
+.org:hover { border-color: var(--green-link); transform: translateY(-2px); }
+.org img { width: 44px; height: 44px; flex: none; object-fit: contain; }
+.org h3 { margin: 0 0 12px; font-size: 21px; }
+.col-body .org p { margin: 0; font-size: 17px; line-height: 1.65; }
+@media (max-width: 760px) { .orgs { grid-template-columns: 1fr; } }
