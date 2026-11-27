@@ -317,10 +317,11 @@ html { scroll-padding-top: 90px; }
 .card p {
   margin: 0;
   font-size: 17px;
-  line-height: 1.68;
+  line-height: 1.65;
   color: #bccdc6;
   max-width: 44ch;
 }
+
 
 /* ---------- verticals ---------- */
 .verticals {
@@ -458,7 +459,7 @@ html { scroll-padding-top: 90px; }
 img.avatar { object-position: center 18%; }
 
 .person h3 {
-  margin: 0 0 4px;
+  margin: 0 0 12px;
   font-size: 21px;
   line-height: 1.25;
   letter-spacing: -0.015em;
@@ -466,7 +467,7 @@ img.avatar { object-position: center 18%; }
 }
 
 .role {
-  margin: 0 0 14px;
+  margin: -8px 0 12px;
   font-family: var(--display);
   font-size: 12px;
   font-weight: 700;
@@ -553,7 +554,7 @@ img.avatar { object-position: center 18%; }
 }
 
 .paper-title {
-  margin: 0 0 14px;
+  margin: 0 0 12px;
   font-size: 22px;
   line-height: 1.2;
   letter-spacing: -0.02em;
@@ -569,7 +570,7 @@ img.avatar { object-position: center 18%; }
 
 .paper-summary {
   margin: 0;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.65;
   color: #4a4738;
 }
@@ -649,12 +650,12 @@ img.avatar { object-position: center 18%; }
 .venue-list li,
 .accepted-badge {
   font-family: var(--display);
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   color: var(--forest);
   border: 2px solid var(--forest);
-  padding: 10px 18px;
+  padding: 8px 14px;
 }
 .accepted-badge {
   align-self: flex-start;
@@ -763,3 +764,12 @@ img.avatar { object-position: center 18%; }
 .org h3 { margin: 0 0 12px; font-size: 21px; }
 .col-body .org p { margin: 0; font-size: 17px; line-height: 1.65; }
 @media (max-width: 760px) { .orgs { grid-template-columns: 1fr; } }
+
+/* UX: visible keyboard focus, smooth in-page scrolling unless motion is reduced */
+:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 2px; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: reduce) { .org, .org:hover { transition: none; transform: none; } }
+
+/* footer stays at the bottom on short pages */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+.site-footer { margin-top: auto; }
